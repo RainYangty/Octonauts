@@ -1,0 +1,6 @@
+<div class="container" on:click="click_alert">
+    <stack class="stack-parent" on:click="click_alert">
+        <image src="{{src}}" class="image" on:click="click_alert"></image>
+        <progress class="shine_alert" type="arc" style="color: {{alert_color}};" percent= "{{process}}"></progress>
+    </stack>
+</div>

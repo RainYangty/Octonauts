@@ -1,0 +1,28 @@
+.container {
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.stack-parent {
+  width: 454px;
+  height: 454px;
+  background-color: #ffffff;
+}
+
+.image {
+  width: 424px;
+  height: 424px;
+  top: 15px;
+  left: 15px;
+}
+
+.shine_alert {
+  width: 454px;
+  height: 454px;
+  total-angle: 360;
+  start-angle: 60;
+  background-color: #C1C6D2;
+  /*color: #F99C3F;*/
+}
